@@ -1,0 +1,1751 @@
+[
+  {
+    "id": "70.951",
+    "name": "White",
+    "rgb": [
+      255,
+      255,
+      255
+    ]
+  },
+  {
+    "id": "70.745",
+    "name": "Dark Rose",
+    "rgb": [
+      120,
+      82,
+      83
+    ]
+  },
+  {
+    "id": "70.766",
+    "name": "Cream White",
+    "rgb": [
+      216,
+      203,
+      187
+    ]
+  },
+  {
+    "id": "70.956",
+    "name": "Clear Orange",
+    "rgb": [
+      206,
+      80,
+      51
+    ]
+  },
+  {
+    "id": "70.859",
+    "name": "Black Red",
+    "rgb": [
+      79,
+      45,
+      44
+    ]
+  },
+  {
+    "id": "70.811",
+    "name": "Blue Violet",
+    "rgb": [
+      87,
+      79,
+      134
+    ],
+    "owned": true
+  },
+  {
+    "id": "70.930",
+    "name": "Dark Blue",
+    "rgb": [
+      37,
+      56,
+      105
+    ]
+  },
+  {
+    "id": "70.966",
+    "name": "Turquoise",
+    "rgb": [
+      10,
+      71,
+      94
+    ]
+  },
+  {
+    "id": "70.757",
+    "name": "Pacific Green",
+    "rgb": [
+      90,
+      116,
+      107
+    ],
+    "owned": true
+  },
+  {
+    "id": "70.827",
+    "name": "Lime Green",
+    "rgb": [
+      123,
+      149,
+      68
+    ]
+  },
+  {
+    "id": "70.892",
+    "name": "Yellow Olive",
+    "rgb": [
+      47,
+      55,
+      47
+    ]
+  },
+  {
+    "id": "70.884",
+    "name": "Stone Grey",
+    "rgb": [
+      134,
+      125,
+      105
+    ],
+    "owned": true
+  },
+  {
+    "id": "70.919",
+    "name": "Cold White",
+    "rgb": [
+      242,
+      242,
+      246
+    ]
+  },
+  {
+    "id": "70.845",
+    "name": "Sunny Skin Tone",
+    "rgb": [
+      236,
+      150,
+      77
+    ]
+  },
+  {
+    "id": "70.837",
+    "name": "Pale Sand",
+    "rgb": [
+      222,
+      187,
+      138
+    ]
+  },
+  {
+    "id": "70.909",
+    "name": "Vermilion",
+    "rgb": [
+      198,
+      47,
+      53
+    ]
+  },
+  {
+    "id": "70.748",
+    "name": "Light Pink",
+    "rgb": [
+      222,
+      138,
+      159
+    ]
+  },
+  {
+    "id": "70.807",
+    "name": "Oxford Blue",
+    "rgb": [
+      58,
+      61,
+      89
+    ]
+  },
+  {
+    "id": "70.925",
+    "name": "Blue",
+    "rgb": [
+      53,
+      45,
+      81
+    ]
+  },
+  {
+    "id": "70.898",
+    "name": "Dark Sea Blue",
+    "rgb": [
+      25,
+      41,
+      55
+    ]
+  },
+  {
+    "id": "70.895",
+    "name": "Gunship Green",
+    "rgb": [
+      69,
+      86,
+      65
+    ]
+  },
+  {
+    "id": "70.967",
+    "name": "Olive Green",
+    "rgb": [
+      77,
+      98,
+      60
+    ]
+  },
+  {
+    "id": "70.896",
+    "name": "Extra Dark Green",
+    "rgb": [
+      31,
+      34,
+      9
+    ]
+  },
+  {
+    "id": "70.987",
+    "name": "Medium Grey",
+    "rgb": [
+      125,
+      112,
+      91
+    ]
+  },
+  {
+    "id": "70.820",
+    "name": "Off-White",
+    "rgb": [
+      242,
+      242,
+      246
+    ]
+  },
+  {
+    "id": "70.804",
+    "name": "Beige Red",
+    "rgb": [
+      173,
+      113,
+      83
+    ]
+  },
+  {
+    "id": "70.858",
+    "name": "Ice Yellow",
+    "rgb": [
+      231,
+      202,
+      116
+    ]
+  },
+  {
+    "id": "70.908",
+    "name": "Carmine Red",
+    "rgb": [
+      149,
+      36,
+      41
+    ]
+  },
+  {
+    "id": "70.958",
+    "name": "Pink",
+    "rgb": [
+      175,
+      84,
+      129
+    ]
+  },
+  {
+    "id": "70.960",
+    "name": "Violet",
+    "rgb": [
+      55,
+      44,
+      80
+    ]
+  },
+  {
+    "id": "70.752",
+    "name": "Infantry Blue",
+    "rgb": [
+      25,
+      24,
+      41
+    ]
+  },
+  {
+    "id": "70.754",
+    "name": "Continental Blue",
+    "rgb": [
+      25,
+      28,
+      40
+    ]
+  },
+  {
+    "id": "70.920",
+    "name": "German Uniform",
+    "rgb": [
+      62,
+      81,
+      70
+    ]
+  },
+  {
+    "id": "70.922",
+    "name": "Uniform Green",
+    "rgb": [
+      68,
+      83,
+      50
+    ]
+  },
+  {
+    "id": "70.760",
+    "name": "Light Mud",
+    "rgb": [
+      121,
+      120,
+      97
+    ]
+  },
+  {
+    "id": "70.821",
+    "name": "Germ. Beige WWII",
+    "rgb": [
+      115,
+      107,
+      86
+    ]
+  },
+  {
+    "id": "70.918",
+    "name": "Ivory",
+    "rgb": [
+      228,
+      219,
+      201
+    ]
+  },
+  {
+    "id": "70.843",
+    "name": "Cork Brown",
+    "rgb": [
+      155,
+      115,
+      87
+    ]
+  },
+  {
+    "id": "70.949",
+    "name": "Light Yellow",
+    "rgb": [
+      243,
+      209,
+      79
+    ]
+  },
+  {
+    "id": "70.926",
+    "name": "Red",
+    "rgb": [
+      118,
+      38,
+      41
+    ]
+  },
+  {
+    "id": "70.945",
+    "name": "Magenta",
+    "rgb": [
+      141,
+      53,
+      93
+    ]
+  },
+  {
+    "id": "70.751",
+    "name": "Black Violet",
+    "rgb": [
+      49,
+      37,
+      49
+    ]
+  },
+  {
+    "id": "70.961",
+    "name": "Sky Blue",
+    "rgb": [
+      101,
+      180,
+      203
+    ]
+  },
+  {
+    "id": "70.755",
+    "name": "Light Emerald",
+    "rgb": [
+      13,
+      129,
+      120
+    ]
+  },
+  {
+    "id": "70.897",
+    "name": "Bronze Green",
+    "rgb": [
+      38,
+      53,
+      36
+    ]
+  },
+  {
+    "id": "70.850",
+    "name": "Medium Olive",
+    "rgb": [
+      59,
+      78,
+      51
+    ]
+  },
+  {
+    "id": "70.924",
+    "name": "Russian Unif. WWII",
+    "rgb": [
+      80,
+      82,
+      56
+    ]
+  },
+  {
+    "id": "70.988",
+    "name": "Khaki",
+    "rgb": [
+      107,
+      96,
+      64
+    ]
+  },
+  {
+    "id": "70.928",
+    "name": "Light Flesh",
+    "rgb": [
+      240,
+      205,
+      175
+    ]
+  },
+  {
+    "id": "70.876",
+    "name": "Brown Sand",
+    "rgb": [
+      140,
+      99,
+      75
+    ]
+  },
+  {
+    "id": "70.952",
+    "name": "Lemon Yellow",
+    "rgb": [
+      222,
+      209,
+      45
+    ]
+  },
+  {
+    "id": "70.747",
+    "name": "Faded Red",
+    "rgb": [
+      184,
+      95,
+      88
+    ]
+  },
+  {
+    "id": "70.802",
+    "name": "Sunset Red",
+    "rgb": [
+      189,
+      50,
+      84
+    ]
+  },
+  {
+    "id": "70.902",
+    "name": "Azure",
+    "rgb": [
+      89,
+      110,
+      159
+    ]
+  },
+  {
+    "id": "70.844",
+    "name": "Deep Sky Blue",
+    "rgb": [
+      71,
+      148,
+      192
+    ]
+  },
+  {
+    "id": "70.838",
+    "name": "Emerald",
+    "rgb": [
+      0,
+      101,
+      79
+    ]
+  },
+  {
+    "id": "70.758",
+    "name": "Bright Green",
+    "rgb": [
+      109,
+      131,
+      81
+    ]
+  },
+  {
+    "id": "70.823",
+    "name": "Luftwaffe Green",
+    "rgb": [
+      46,
+      59,
+      35
+    ]
+  },
+  {
+    "id": "70.893",
+    "name": "US Dark Green",
+    "rgb": [
+      68,
+      70,
+      56
+    ]
+  },
+  {
+    "id": "70.762",
+    "name": "Grey Brown",
+    "rgb": [
+      83,
+      71,
+      36
+    ]
+  },
+  {
+    "id": "70.815",
+    "name": "Basic Skin Tone",
+    "rgb": [
+      230,
+      166,
+      135
+    ]
+  },
+  {
+    "id": "70.746",
+    "name": "Chestnut Brown",
+    "rgb": [
+      137,
+      119,
+      112
+    ]
+  },
+  {
+    "id": "70.915",
+    "name": "Deep Yellow",
+    "rgb": [
+      237,
+      198,
+      37
+    ]
+  },
+  {
+    "id": "70.829",
+    "name": "Amaranth Red",
+    "rgb": [
+      211,
+      87,
+      60
+    ]
+  },
+  {
+    "id": "70.812",
+    "name": "Violet Red",
+    "rgb": [
+      93,
+      52,
+      65
+    ]
+  },
+  {
+    "id": "70.965",
+    "name": "Prussian Blue",
+    "rgb": [
+      51,
+      71,
+      99
+    ]
+  },
+  {
+    "id": "70.841",
+    "name": "Andrea Blue",
+    "rgb": [
+      0,
+      116,
+      174
+    ]
+  },
+  {
+    "id": "70.974",
+    "name": "Green Sky",
+    "rgb": [
+      111,
+      140,
+      103
+    ]
+  },
+  {
+    "id": "70.891",
+    "name": "Intermediate Green",
+    "rgb": [
+      79,
+      103,
+      71
+    ]
+  },
+  {
+    "id": "70.975",
+    "name": "Military Green",
+    "rgb": [
+      57,
+      61,
+      49
+    ]
+  },
+  {
+    "id": "70.890",
+    "name": "Refractive Green",
+    "rgb": [
+      63,
+      70,
+      52
+    ]
+  },
+  {
+    "id": "70.763",
+    "name": "Canvas",
+    "rgb": [
+      66,
+      58,
+      28
+    ]
+  },
+  {
+    "id": "70.835",
+    "name": "Salmon Rose",
+    "rgb": [
+      223,
+      140,
+      123
+    ]
+  },
+  {
+    "id": "70.955",
+    "name": "Flat Flesh",
+    "rgb": [
+      220,
+      151,
+      94
+    ]
+  },
+  {
+    "id": "70.953",
+    "name": "Flat Yellow",
+    "rgb": [
+      245,
+      183,
+      66
+    ]
+  },
+  {
+    "id": "70.817",
+    "name": "Scarlet",
+    "rgb": [
+      193,
+      71,
+      56
+    ]
+  },
+  {
+    "id": "70.959",
+    "name": "Purple",
+    "rgb": [
+      81,
+      51,
+      88
+    ]
+  },
+  {
+    "id": "70.899",
+    "name": "Dark Prussian Blue",
+    "rgb": [
+      51,
+      35,
+      65
+    ]
+  },
+  {
+    "id": "70.963",
+    "name": "Medium Blue",
+    "rgb": [
+      14,
+      72,
+      115
+    ]
+  },
+  {
+    "id": "70.756",
+    "name": "Splinter Green",
+    "rgb": [
+      66,
+      102,
+      70
+    ]
+  },
+  {
+    "id": "70.833",
+    "name": "Fern Green",
+    "rgb": [
+      66,
+      87,
+      55
+    ]
+  },
+  {
+    "id": "70.885",
+    "name": "Pastel Green",
+    "rgb": [
+      136,
+      145,
+      111
+    ]
+  },
+  {
+    "id": "70.888",
+    "name": "Olive Grey",
+    "rgb": [
+      56,
+      61,
+      43
+    ]
+  },
+  {
+    "id": "70.740",
+    "name": "Cam. Middle Brown",
+    "rgb": [
+      72,
+      58,
+      32
+    ]
+  },
+  {
+    "id": "70.805",
+    "name": "German Orange",
+    "rgb": [
+      184,
+      103,
+      92
+    ]
+  },
+  {
+    "id": "70.927",
+    "name": "Dark Flesh",
+    "rgb": [
+      206,
+      147,
+      69
+    ]
+  },
+  {
+    "id": "70.948",
+    "name": "Golden Yellow",
+    "rgb": [
+      250,
+      166,
+      62
+    ]
+  },
+  {
+    "id": "70.947",
+    "name": "Dark Vermilion",
+    "rgb": [
+      180,
+      47,
+      51
+    ]
+  },
+  {
+    "id": "70.810",
+    "name": "Royal Purple",
+    "rgb": [
+      71,
+      35,
+      67
+    ]
+  },
+  {
+    "id": "70.901",
+    "name": "Pastel Blue",
+    "rgb": [
+      94,
+      124,
+      145
+    ]
+  },
+  {
+    "id": "70.753",
+    "name": "Light Blue Green",
+    "rgb": [
+      27,
+      156,
+      166
+    ]
+  },
+  {
+    "id": "70.969",
+    "name": "Park Green Flat",
+    "rgb": [
+      35,
+      103,
+      79
+    ]
+  },
+  {
+    "id": "70.968",
+    "name": "Flat Green",
+    "rgb": [
+      49,
+      76,
+      47
+    ]
+  },
+  {
+    "id": "70.886",
+    "name": "Green Grey",
+    "rgb": [
+      101,
+      103,
+      86
+    ]
+  },
+  {
+    "id": "70.894",
+    "name": "Cam. Olive Green",
+    "rgb": [
+      52,
+      55,
+      45
+    ]
+  },
+  {
+    "id": "70.941",
+    "name": "Burnt Umber",
+    "rgb": [
+      119,
+      223,
+      49
+    ]
+  },
+  {
+    "id": "70.944",
+    "name": "Old Rose",
+    "rgb": [
+      183,
+      112,
+      113
+    ]
+  },
+  {
+    "id": "70.860",
+    "name": "Med. Flesh Tone",
+    "rgb": [
+      173,
+      122,
+      72
+    ]
+  },
+  {
+    "id": "70.911",
+    "name": "Light Orange",
+    "rgb": [
+      243,
+      121,
+      50
+    ]
+  },
+  {
+    "id": "70.957",
+    "name": "Flat Red",
+    "rgb": [
+      159,
+      47,
+      50
+    ]
+  },
+  {
+    "id": "70.749",
+    "name": "Dark Purple",
+    "rgb": [
+      61,
+      34,
+      52
+    ]
+  },
+  {
+    "id": "70.962",
+    "name": "Flat Blue",
+    "rgb": [
+      61,
+      82,
+      124
+    ]
+  },
+  {
+    "id": "70.808",
+    "name": "Blue Green",
+    "rgb": [
+      10,
+      126,
+      138
+    ]
+  },
+  {
+    "id": "70.970",
+    "name": "Deep Green",
+    "rgb": [
+      23,
+      75,
+      47
+    ]
+  },
+  {
+    "id": "70.979",
+    "name": "Cam. Dark Green",
+    "rgb": [
+      25,
+      43,
+      30
+    ]
+  },
+  {
+    "id": "70.830",
+    "name": "Ger. Fieldgrey WWII",
+    "rgb": [
+      80,
+      81,
+      59
+    ]
+  },
+  {
+    "id": "70.741",
+    "name": "Cam. Black Green",
+    "rgb": [
+      71,
+      53,
+      45
+    ]
+  },
+  {
+    "id": "70.806",
+    "name": "German Yellow",
+    "rgb": [
+      196,
+      178,
+      100
+    ]
+  },
+  {
+    "id": "70.803",
+    "name": "Brown Rose",
+    "rgb": [
+      151,
+      105,
+      101
+    ]
+  },
+  {
+    "id": "70.929",
+    "name": "Light Brown",
+    "rgb": [
+      156,
+      96,
+      59
+    ]
+  },
+  {
+    "id": "70.851",
+    "name": "Bright Orange",
+    "rgb": [
+      225,
+      100,
+      44
+    ]
+  },
+  {
+    "id": "70.946",
+    "name": "Dark Red",
+    "rgb": [
+      97,
+      45,
+      39
+    ]
+  },
+  {
+    "id": "70.750",
+    "name": "Light Violet",
+    "rgb": [
+      158,
+      141,
+      181
+    ]
+  },
+  {
+    "id": "70.809",
+    "name": "Royal Blue",
+    "rgb": [
+      15,
+      78,
+      135
+    ]
+  },
+  {
+    "id": "70.840",
+    "name": "Light Turquoise",
+    "rgb": [
+      1,
+      107,
+      138
+    ]
+  },
+  {
+    "id": "70.980",
+    "name": "Black Green",
+    "rgb": [
+      30,
+      50,
+      41
+    ]
+  },
+  {
+    "id": "70.954",
+    "name": "Yellow Green",
+    "rgb": [
+      213,
+      223,
+      62
+    ]
+  },
+  {
+    "id": "70.759",
+    "name": "German Tank Crew",
+    "rgb": [
+      74,
+      72,
+      60
+    ]
+  },
+  {
+    "id": "70.986",
+    "name": "Deck Tan",
+    "rgb": [
+      162,
+      158,
+      141
+    ]
+  },
+  {
+    "id": "70.978",
+    "name": "Dark Yellow",
+    "rgb": [
+      139,
+      134,
+      68
+    ]
+  },
+  {
+    "id": "70.881",
+    "name": "Green Yellow",
+    "rgb": [
+      84,
+      227,
+      68
+    ]
+  },
+  {
+    "id": "70.917",
+    "name": "Beige",
+    "rgb": [
+      217,
+      100,
+      238
+    ]
+  },
+  {
+    "id": "70.874",
+    "name": "Tan Earth",
+    "rgb": [
+      46,
+      95,
+      201
+    ]
+  },
+  {
+    "id": "70.983",
+    "name": "Flat Earth",
+    "rgb": [
+      204,
+      123,
+      29
+    ]
+  },
+  {
+    "id": "70.818",
+    "name": "Red Leather",
+    "rgb": [
+      184,
+      41,
+      131
+    ]
+  },
+  {
+    "id": "70.772",
+    "name": "Medium Grey Bl",
+    "rgb": [
+      163,
+      152,
+      35
+    ]
+  },
+  {
+    "id": "70.870",
+    "name": "Medium Sea Grey",
+    "rgb": [
+      92,
+      60,
+      208
+    ]
+  },
+  {
+    "id": "70.950",
+    "name": "Black",
+    "rgb": [
+      8,
+      146,
+      109
+    ]
+  },
+  {
+    "id": "70.887",
+    "name": "US Olive Drab",
+    "rgb": [
+      238,
+      31,
+      134
+    ]
+  },
+  {
+    "id": "70.914",
+    "name": "Green Ochre",
+    "rgb": [
+      186,
+      196,
+      51
+    ]
+  },
+  {
+    "id": "70.873",
+    "name": "US Field",
+    "rgb": [
+      10,
+      135,
+      17
+    ]
+  },
+  {
+    "id": "70.825",
+    "name": "Pale Brown",
+    "rgb": [
+      191,
+      73,
+      109
+    ]
+  },
+  {
+    "id": "70.982",
+    "name": "Cavalry Brown",
+    "rgb": [
+      214,
+      37,
+      99
+    ]
+  },
+  {
+    "id": "70.943",
+    "name": "Grey Blue",
+    "rgb": [
+      226,
+      108,
+      53
+    ]
+  },
+  {
+    "id": "70.991",
+    "name": "Dark Sea",
+    "rgb": [
+      230,
+      138,
+      167
+    ]
+  },
+  {
+    "id": "70.861",
+    "name": "Gloss Black",
+    "rgb": [
+      123,
+      155,
+      206
+    ]
+  },
+  {
+    "id": "70.976",
+    "name": "Buff",
+    "rgb": [
+      181,
+      61,
+      67
+    ]
+  },
+  {
+    "id": "70.824",
+    "name": "Orange Ochre",
+    "rgb": [
+      163,
+      56,
+      190
+    ]
+  },
+  {
+    "id": "70.768",
+    "name": "BC Dark Brown",
+    "rgb": [
+      45,
+      14,
+      140
+    ]
+  },
+  {
+    "id": "70.940",
+    "name": "Saddle Brown",
+    "rgb": [
+      207,
+      51,
+      126
+    ]
+  },
+  {
+    "id": "70.814",
+    "name": "Burnt Red",
+    "rgb": [
+      131,
+      228,
+      109
+    ]
+  },
+  {
+    "id": "70.964",
+    "name": "Field Blue",
+    "rgb": [
+      132,
+      75,
+      19
+    ]
+  },
+  {
+    "id": "70.773",
+    "name": "Violet Grey",
+    "rgb": [
+      31,
+      93,
+      191
+    ]
+  },
+  {
+    "id": "70.828",
+    "name": "Mahogany Ink",
+    "rgb": [
+      72,
+      156,
+      49
+    ]
+  },
+  {
+    "id": "70.882",
+    "name": "Middle Stone",
+    "rgb": [
+      241,
+      137,
+      68
+    ]
+  },
+  {
+    "id": "70.880",
+    "name": "Khaki Grey",
+    "rgb": [
+      44,
+      51,
+      238
+    ]
+  },
+  {
+    "id": "70.871",
+    "name": "Leather Brown",
+    "rgb": [
+      134,
+      56,
+      51
+    ]
+  },
+  {
+    "id": "70.846",
+    "name": "Mahogany Brown",
+    "rgb": [
+      126,
+      28,
+      109
+    ]
+  },
+  {
+    "id": "70.985",
+    "name": "Hull Red",
+    "rgb": [
+      112,
+      143,
+      234
+    ]
+  },
+  {
+    "id": "70.816",
+    "name": "Luftwaffe Uniform",
+    "rgb": [
+      40,
+      58,
+      193
+    ]
+  },
+  {
+    "id": "70.866",
+    "name": "Grey Green",
+    "rgb": [
+      88,
+      35,
+      141
+    ]
+  },
+  {
+    "id": "70.939",
+    "name": "Smoke Ink",
+    "rgb": [
+      41,
+      185,
+      82
+    ]
+  },
+  {
+    "id": "70.764",
+    "name": "Military Yellow",
+    "rgb": [
+      121,
+      16,
+      182
+    ]
+  },
+  {
+    "id": "70.872",
+    "name": "Chocolate Brown",
+    "rgb": [
+      223,
+      144,
+      207
+    ]
+  },
+  {
+    "id": "70.822",
+    "name": "Cam. Black Brown",
+    "rgb": [
+      185,
+      106,
+      33
+    ]
+  },
+  {
+    "id": "70.984",
+    "name": "Flat Brown",
+    "rgb": [
+      236,
+      121,
+      155
+    ]
+  },
+  {
+    "id": "70.993",
+    "name": "White Grey",
+    "rgb": [
+      42,
+      123,
+      123
+    ]
+  },
+  {
+    "id": "70.994",
+    "name": "Dark Grey",
+    "rgb": [
+      22,
+      128,
+      20
+    ]
+  },
+  {
+    "id": "70.862",
+    "name": "Black Grey",
+    "rgb": [
+      133,
+      207,
+      211
+    ]
+  },
+  {
+    "id": "70.923",
+    "name": "Japan. Unif. WWII",
+    "rgb": [
+      56,
+      61,
+      205
+    ]
+  },
+  {
+    "id": "70.847",
+    "name": "Dark Sand",
+    "rgb": [
+      14,
+      103,
+      205
+    ]
+  },
+  {
+    "id": "70.916",
+    "name": "Sand Yellow",
+    "rgb": [
+      207,
+      127,
+      77
+    ]
+  },
+  {
+    "id": "70.771",
+    "name": "Dark Rust",
+    "rgb": [
+      246,
+      207,
+      115
+    ]
+  },
+  {
+    "id": "70.883",
+    "name": "Silver Grey",
+    "rgb": [
+      87,
+      108,
+      39
+    ]
+  },
+  {
+    "id": "70.989",
+    "name": "Sky Grey",
+    "rgb": [
+      136,
+      34,
+      41
+    ]
+  },
+  {
+    "id": "70.836",
+    "name": "London Grey",
+    "rgb": [
+      201,
+      36,
+      207
+    ]
+  },
+  {
+    "id": "70.879",
+    "name": "Green Brown",
+    "rgb": [
+      156,
+      233,
+      83
+    ]
+  },
+  {
+    "id": "70.819",
+    "name": "Iraqi Sand",
+    "rgb": [
+      242,
+      231,
+      36
+    ]
+  },
+  {
+    "id": "70.977",
+    "name": "Desert Yellow",
+    "rgb": [
+      26,
+      116,
+      218
+    ]
+  },
+  {
+    "id": "70.913",
+    "name": "Yellow Ochre",
+    "rgb": [
+      161,
+      79,
+      233
+    ]
+  },
+  {
+    "id": "70.971",
+    "name": "Light Green Grey",
+    "rgb": [
+      219,
+      98,
+      140
+    ]
+  },
+  {
+    "id": "70.990",
+    "name": "Light Grey",
+    "rgb": [
+      204,
+      191,
+      109
+    ]
+  },
+  {
+    "id": "70.869",
+    "name": "Basalt Grey",
+    "rgb": [
+      235,
+      129,
+      196
+    ]
+  },
+  {
+    "id": "70.921",
+    "name": "English Uniform",
+    "rgb": [
+      95,
+      129,
+      243
+    ]
+  },
+  {
+    "id": "70.767",
+    "name": "Desert Brown",
+    "rgb": [
+      61,
+      53,
+      173
+    ]
+  },
+  {
+    "id": "70.769",
+    "name": "Mustard Brown",
+    "rgb": [
+      221,
+      135,
+      178
+    ]
+  },
+  {
+    "id": "70.877",
+    "name": "Gold Brown",
+    "rgb": [
+      207,
+      198,
+      119
+    ]
+  },
+  {
+    "id": "70.907",
+    "name": "Pale Grey Blue",
+    "rgb": [
+      129,
+      127,
+      43
+    ]
+  },
+  {
+    "id": "70.905",
+    "name": "Blue Grey Pale",
+    "rgb": [
+      92,
+      195,
+      57
+    ]
+  },
+  {
+    "id": "70.868",
+    "name": "Dark Sea Green",
+    "rgb": [
+      100,
+      189,
+      21
+    ]
+  },
+  {
+    "id": "70.826",
+    "name": "Medium Brown",
+    "rgb": [
+      22,
+      126,
+      34
+    ]
+  },
+  {
+    "id": "70.761",
+    "name": "Old Wood",
+    "rgb": [
+      243,
+      168,
+      121
+    ]
+  },
+  {
+    "id": "70.770",
+    "name": "New Wood",
+    "rgb": [
+      190,
+      48,
+      180
+    ]
+  },
+  {
+    "id": "70.856",
+    "name": "Ochre Brown",
+    "rgb": [
+      88,
+      226,
+      215
+    ]
+  },
+  {
+    "id": "70.906",
+    "name": "Pale Blue",
+    "rgb": [
+      47,
+      217,
+      141
+    ]
+  },
+  {
+    "id": "70.992",
+    "name": "Neutral Grey",
+    "rgb": [
+      129,
+      239,
+      243
+    ]
+  },
+  {
+    "id": "70.995",
+    "name": "German Grey",
+    "rgb": [
+      37,
+      65,
+      169
+    ]
+  },
+  {
+    "id": "70.889",
+    "name": "Olive Brown",
+    "rgb": [
+      37,
+      235,
+      166
+    ]
+  },
+  {
+    "id": "70.765",
+    "name": "Desert Tan",
+    "rgb": [
+      210,
+      83,
+      134
+    ]
+  },
+  {
+    "id": "70.875",
+    "name": "Beige Brown",
+    "rgb": [
+      12,
+      170,
+      33
+    ]
+  },
+  {
+    "id": "70.981",
+    "name": "Orange Brown",
+    "rgb": [
+      135,
+      236,
+      96
+    ]
+  },
+  {
+    "id": "70.972",
+    "name": "Light Green Blue",
+    "rgb": [
+      180,
+      49,
+      62
+    ]
+  },
+  {
+    "id": "70.867",
+    "name": "Dark Blue Grey",
+    "rgb": [
+      140,
+      201,
+      49
+    ]
+  },
+  {
+    "id": "70.774",
+    "name": "Lavender Grey",
+    "rgb": [
+      12,
+      188,
+      176
+    ]
+  }
+]
